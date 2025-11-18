@@ -1,0 +1,74 @@
+
+
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    background: royalblue;
+    justify-items: center;
+    align-items: center;
+}
+
+.kalkulator {
+    margin: 40px auto;
+    padding: 24px;
+    border: 3px solid slategrey;
+    border-radius: 20px;
+    width: auto;
+    box-sizing: border-box;
+    background: aliceblue;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    display: flex;
+    justify-content: center;
+}
+
+.nama-kamu {
+    text-align: center;
+    margin-bottom: 16px;
+    font-family: monospace;
+    color: violet;
+}
+
+.tampilan {
+    display: block;
+    margin-bottom: 10px;
+    width: 95%;
+    text-align: center;
+
+
+}
+
+
+.tombol {
+    background-color: aliceblue;
+    border: 1px solid slategray;
+    border-radius: 2px;
+    font-family: monospace;
+    font-size: large;
+    cursor: pointer;
+}
+
+.operator {
+    background-color: azure;
+}
+
+.tombol:active {
+    background-color: silver;
+   
+}
+
+.sama-dengan {
+    background-color: red;
+    border: 1px solid slategray;
+    border-radius: 2px;
+}
+
+.reset {
+    background-color: slategray;
+    color: aliceblue;
+}
